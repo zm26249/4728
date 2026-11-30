@@ -2,7 +2,7 @@ function hyoji17(){
   var str17="一文字ずつ表示します。";
   // テキストボックスの文字数
   
-  var cut17=document.timer17.moji17.value.length;
+  var cnt17=document.timer17.moji17.value.length;
   //文字が全部表示されているか確認
 
   if ( cnt17 < 11 ){
