@@ -1,8 +1,7 @@
 function imgchange18(){
   //画像を変更する
-  document.getElementById('image18').src='./image/bulbon.gif';
-  //3秒後に元の画像に戻す
-setTimeout(function(){
-  document.getElementById('image18').src='./image/bulbpff.gif';
-},3000);
+  imgchange1();
+
+  //3秒後に元に戻す
+  setTimeout(imgchange2,3000);
 }
