@@ -2,7 +2,7 @@ function bmi710(){
   var height= document.getElementById('height710').value;
   var weight= document.getElementById('weight710').value;
 
-  var bmi=weight / height / 100 * height / 100);
+  var bmi=weight / (height / 100 * height / 100);
 
 if(bmi < 18.5) {
   alert('低体重');
